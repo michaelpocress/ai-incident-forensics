@@ -54,7 +54,7 @@ def _payload_hash(event: Event) -> str:
 
 
 def _entry_hash(prev_hash: str, payload_hash: str, index: int) -> str:
-    return hashlib.sha256(f"{index}:{prev_hash}:{payload_hash}".encode("utf-8")).hexdigest()
+    return hashlib.sha256(f"{index}:{prev_hash}:{payload_hash}".encode()).hexdigest()
 
 
 def seal_events(events: list[Event]) -> list[SealedEntry]:

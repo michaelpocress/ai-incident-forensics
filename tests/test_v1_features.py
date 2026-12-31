@@ -81,9 +81,11 @@ def test_sdk_records_a_run_and_infers_failure():
 
 def test_sdk_rejects_unregistered_bundle():
     rec = EvidenceRecorder()
-    with pytest.raises(KeyError):
-        with rec.record_run(run_id="r", tenant_id="t", request_id="q", actor="u", version_bundle_id="nope"):
-            pass
+    with (
+        pytest.raises(KeyError),
+        rec.record_run(run_id="r", tenant_id="t", request_id="q", actor="u", version_bundle_id="nope"),
+    ):
+        pass
 
 
 # -- tamper-evident ledger --------------------------------------------------- #

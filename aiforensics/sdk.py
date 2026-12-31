@@ -23,10 +23,11 @@ and it assembles a valid evidence bundle you can dump to JSON and feed to the CL
 
 from __future__ import annotations
 
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
-from typing import Any, Callable, Iterator
+from typing import Any
 
 from .models import (
     Dataset,

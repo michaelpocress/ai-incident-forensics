@@ -58,68 +58,68 @@ from .validate import CompletenessFinding, has_blocking_issues, validate_dataset
 __version__ = "0.1.0"
 
 __all__ = [
-    "__version__",
-    # loading
-    "load_dataset",
-    "DatasetError",
+    "ActionLogEntry",
+    "BlastRadius",
+    "CompletenessFinding",
     # model
     "Dataset",
+    "DatasetError",
     "Event",
     "EventStatus",
     "EventType",
+    # instrumentation SDK
+    "EvidenceRecorder",
+    "ExecutionGraph",
     "ExecutionRun",
+    "Finding",
     "Incident",
+    "IncidentForensics",
     "IncidentStatus",
     "Outcome",
-    "Severity",
-    "VersionBundle",
-    "ActionLogEntry",
-    # reconstruction
-    "reconstruct_run",
     "Reconstruction",
+    "RootCause",
+    "RunContext",
+    "SealedEntry",
+    "Severity",
+    "SteppingClock",
     "TimelineEntry",
-    "ExecutionGraph",
+    "VerificationResult",
+    "VersionBundle",
+    "__version__",
     # root cause
     "analyse_root_cause",
-    "RootCause",
-    "diff_bundles",
-    "find_last_known_good",
+    "chain_head",
     # blast radius
     "compute_blast_radius",
-    "BlastRadius",
+    # serialisation
+    "dataset_to_dict",
     # detection
     "detect_incidents",
+    "diff_bundles",
+    "dump_dataset",
+    "dump_ledger",
+    "dumps_dataset",
     "evaluate_run",
-    "primary_finding",
-    "Finding",
-    # evidence quality
-    "validate_dataset",
-    "CompletenessFinding",
+    "find_last_known_good",
     "has_blocking_issues",
+    # pipeline + reporting
+    "investigate",
+    # loading
+    "load_dataset",
+    "load_ledger",
     # response
     "log_response",
+    "primary_finding",
+    # reconstruction
+    "reconstruct_run",
+    "render_html",
+    "render_json",
+    "render_markdown",
     # evidence ledger
     "seal_dataset",
     "seal_events",
-    "verify_chain",
-    "chain_head",
-    "dump_ledger",
-    "load_ledger",
-    "SealedEntry",
-    "VerificationResult",
-    # instrumentation SDK
-    "EvidenceRecorder",
-    "RunContext",
-    "SteppingClock",
-    # serialisation
-    "dataset_to_dict",
-    "dumps_dataset",
-    "dump_dataset",
-    # pipeline + reporting
-    "investigate",
-    "IncidentForensics",
-    "render_markdown",
-    "render_json",
-    "render_html",
     "to_dict",
+    # evidence quality
+    "validate_dataset",
+    "verify_chain",
 ]
