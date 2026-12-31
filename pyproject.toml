@@ -26,8 +26,8 @@ dev = ["pytest>=7.0", "ruff>=0.6", "mypy>=1.8"]
 aiforensics = "aiforensics.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/mpocress/ai-incident-forensics"
-Repository = "https://github.com/mpocress/ai-incident-forensics"
+Homepage = "https://github.com/michaelpocress/ai-incident-forensics"
+Repository = "https://github.com/michaelpocress/ai-incident-forensics"
 
 [tool.setuptools]
 packages = ["aiforensics"]
